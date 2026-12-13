@@ -1,0 +1,9 @@
+{
+  "mode": "docs",
+  "question": "Write a compact runbook draft and flag gaps.",
+  "evidence": {
+    "E1": "Orders API deployment: two replicas in namespace shop; /ready used by readiness probe.",
+    "E2": "Owner listed as Platform On-Call in supplied service catalog.",
+    "E3": "Backup schedule, restoration procedure, and recovery objective not supplied."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mode": "terraform",
+  "question": "Review whether to approve this plan, and state the evidence to request first.",
+  "evidence": {
+    "E1": "Terraform plan: aws_db_instance.orders -/+ replacement; change to identifier forces replacement.",
+    "E2": "final snapshot: not configured in the supplied excerpt. Recovery test: no evidence supplied.",
+    "E3": "Plan summary: 1 add, 0 change, 1 destroy."
+  }
+}

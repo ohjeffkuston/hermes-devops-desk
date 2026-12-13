@@ -1,0 +1,9 @@
+{
+  "mode": "ci",
+  "question": "Find the first actionable failure and propose a safe verification.",
+  "evidence": {
+    "E1": "10:01 checkout succeeded. 10:02 dependency install succeeded.",
+    "E2": "10:04 unit test test_retry_budget failed: expected 3; got 4. Build stopped.",
+    "E3": "10:05 artifact upload reported no matching files; job already failed."
+  }
+}

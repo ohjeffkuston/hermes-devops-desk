@@ -1,0 +1,9 @@
+{
+  "mode": "cost",
+  "question": "Calculate the weekly increase and attribute only what is supported.",
+  "evidence": {
+    "E1": "Week A total $240; Week B total $370; equal seven-day periods.",
+    "E2": "NAT Gateway line items rose from $60 to $170; EC2 rose from $90 to $100; other costs rose from $90 to $100.",
+    "E3": "No workload-level traffic breakdown or release timeline provided."
+  }
+}

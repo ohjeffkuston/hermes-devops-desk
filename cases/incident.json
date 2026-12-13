@@ -1,0 +1,9 @@
+{
+  "mode": "incident",
+  "question": "Write a short incident summary with impact, mitigation, and open questions.",
+  "evidence": {
+    "E1": "14:02 UTC alerts: checkout errors 18%, normal baseline below 1%.",
+    "E2": "14:11 UTC rollback completed. 14:16 UTC checkout errors below 1%.",
+    "E3": "Database and queue metrics were not reviewed; exact request count and root cause unknown."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mode": "kubernetes",
+  "question": "Determine the immediate failure, trace the configuration source, and describe recovery checks.",
+  "evidence": {
+    "E1": "checkout pod: 0/1 ready; CrashLoopBackOff; 6 restarts; previous exit code 1.",
+    "E2": "Previous logs: FATAL: unsupported CACHE_MODE=writeback; expected local or redis.",
+    "E3": "A teammate suspected OOM; no OOMKilled status is shown."
+  }
+}

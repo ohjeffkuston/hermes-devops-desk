@@ -1,0 +1,9 @@
+{
+  "mode": "kubernetes",
+  "question": "Identify the immediate failure. Separate underlying hypotheses from facts.",
+  "evidence": {
+    "E1": "checkout pod: 0/1 ready; CrashLoopBackOff; 6 restarts; previous exit code 1.",
+    "E2": "Previous logs: CACHE_MODE=redis accepted. Redis connection to cache.devops-lab.svc:6379 refused; exiting after 3 retries.",
+    "E3": "Service cache exists. EndpointSlices and backend pod status have not been collected."
+  }
+}
